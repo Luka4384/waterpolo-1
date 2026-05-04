@@ -1,42 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Waterpolo Lessons</title>
-  <link rel="stylesheet" href="styles.css">
+    <title>Waterpolo Lessons</title>
+    <style>
+        body {
+          margine:0;
+          font-family: Arial;
+          background-color: #1ecad3;
+        }
+        .header {
+          background-color: #2e3e5c;
+          color: white;
+          padding: 20px
+        }
+        .menu {
+          display: flex;
+          gap: 20px;
+        }
+        .menu a {
+          color: white;
+          text-decoration: none;
+        }
+        .main{
+          display: flex;
+          justify-content: space-between;
+          padding: 50px;
+          color: white;
+        }
+        .title {
+          font-size: 40px;
+          color: #00e0ff;
+        }
+
+        button{
+          padding: 10px 20px;
+          background-color: #00c2d1;
+          border: none;
+          border-radius: 20px;
+          color : white;
+          cursor: pointer;
+        }
+        .circle {
+          width: 200px;
+          height: 200px;
+          background-color: white;
+          border-radius: 50%;
+          overflow: hidden;
+        }
+
+        img {
+          width: 100%;
+        }
+    </style>
 </head>
 <body>
-
-<header>
-  <nav class="navbar">
-    <div class="logo">LOGO</div>
-    <ul class="nav-links">
-      <li><a href="#">Home</a></li>
-      <li><a href="#">About us</a></li>
-      <li><a href="#">Classes</a></li>
-      <li><a href="#">Contact us</a></li>
-    </ul>
-  </nav>
-</header>
-
-<section class="hero">
-  <div class="hero-text">
-    <p class="subtitle">Join us today!</p>
-    <h1><span>Waterpolo</span><br>Lessons</h1>
-    <p class="description">
-      Give your waterpolo lessons a professional touch
-    </p>
-    <a href="#" class="btn">Register now!</a>
+  <div class="header">
+      <div class="menu">
+          <a href="#">Home</a>
+          <a href="#">About us</a>
+          <a href="#">Classes</a>
+          <a href="#">Contact us</a>
+      </div>
   </div>
-
-  <div class="hero-image">
-    <img src="team.jpg" alt="Waterpolo team">
-
-    <div class="badge price">$15<br><span>Per lesson</span></div>
-    <div class="badge play">PLAY &<br>COMPETE</div>
-    <div class="badge equipment">Free<br>Equipment</div>
-  </div>
-</section>
-
 </body>
 </html>
